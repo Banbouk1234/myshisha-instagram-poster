@@ -3671,3 +3671,17 @@
 [2026-12-12 07:57:59 UTC] Publishing story ...
 [2026-12-12 07:58:04 UTC] Published! Media ID: 18107651003647344
 [2026-12-12 07:58:04 UTC] Success! Posted 52.png as story (media_id=18107651003647344)
+[2026-12-12 21:13:07 UTC] === Instagram Story Poster started ===
+[2026-12-12 21:13:07 UTC] IG_USER_ID: 17841448557709921
+[2026-12-12 21:13:07 UTC] GITHUB_REPO: Banbouk1234/myshisha-instagram-poster
+[2026-12-12 21:13:07 UTC] Already posted: 28 images
+[2026-12-12 21:13:07 UTC] Next image: 53.png
+[2026-12-12 21:13:07 UTC] Creating Instagram Stories container ...
+[2026-12-12 21:13:07 UTC]   image_url: https://raw.githubusercontent.com/Banbouk1234/myshisha-instagram-poster/main/53.png
+[2026-12-12 21:13:12 UTC] Container created: 18114139601618591
+[2026-12-12 21:13:12 UTC] Waiting for container to be FINISHED ...
+[2026-12-12 21:13:12 UTC]   status: IN_PROGRESS
+[2026-12-12 21:13:18 UTC]   status: FINISHED
+[2026-12-12 21:13:18 UTC] Publishing story ...
+[2026-12-12 21:13:21 UTC] Published! Media ID: 17922652755552850
+[2026-12-12 21:13:21 UTC] Success! Posted 53.png as story (media_id=17922652755552850)
