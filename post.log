@@ -3927,3 +3927,16 @@
 [2026-12-21 22:48:27 UTC] Publishing story ...
 [2026-12-21 22:48:31 UTC] Published! Media ID: 18205846453382991
 [2026-12-21 22:48:31 UTC] Success! Posted 9.png as story (media_id=18205846453382991)
+[2026-12-22 13:08:40 UTC] === Instagram Story Poster started ===
+[2026-12-22 13:08:40 UTC] IG_USER_ID: 17841448557709921
+[2026-12-22 13:08:40 UTC] GITHUB_REPO: Banbouk1234/myshisha-instagram-poster
+[2026-12-22 13:08:40 UTC] Already posted: 47 images
+[2026-12-22 13:08:40 UTC] Next image: Cherry Candy .png
+[2026-12-22 13:08:40 UTC] Creating Instagram Stories container ...
+[2026-12-22 13:08:40 UTC]   image_url: https://raw.githubusercontent.com/Banbouk1234/myshisha-instagram-poster/main/Cherry Candy .png
+[2026-12-22 13:08:44 UTC] Container created: 18115294898618591
+[2026-12-22 13:08:44 UTC] Waiting for container to be FINISHED ...
+[2026-12-22 13:08:44 UTC]   status: FINISHED
+[2026-12-22 13:08:44 UTC] Publishing story ...
+[2026-12-22 13:08:49 UTC] Published! Media ID: 18227214289349243
+[2026-12-22 13:08:49 UTC] Success! Posted Cherry Candy .png as story (media_id=18227214289349243)
