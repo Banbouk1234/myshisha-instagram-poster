@@ -3982,3 +3982,16 @@
 [2026-12-23 20:59:45 UTC] Publishing story ...
 [2026-12-23 20:59:49 UTC] Published! Media ID: 18153469405602102
 [2026-12-23 20:59:49 UTC] Success! Posted Magic Love.PNG as story (media_id=18153469405602102)
+[2026-12-24 12:55:28 UTC] === Instagram Story Poster started ===
+[2026-12-24 12:55:28 UTC] IG_USER_ID: 17841448557709921
+[2026-12-24 12:55:28 UTC] GITHUB_REPO: Banbouk1234/myshisha-instagram-poster
+[2026-12-24 12:55:28 UTC] Already posted: 51 images
+[2026-12-24 12:55:28 UTC] Next image: Strawberry Mango 4.PNG
+[2026-12-24 12:55:28 UTC] Creating Instagram Stories container ...
+[2026-12-24 12:55:28 UTC]   image_url: https://raw.githubusercontent.com/Banbouk1234/myshisha-instagram-poster/main/Strawberry Mango 4.PNG
+[2026-12-24 12:55:34 UTC] Container created: 18115544807618591
+[2026-12-24 12:55:34 UTC] Waiting for container to be FINISHED ...
+[2026-12-24 12:55:36 UTC]   status: FINISHED
+[2026-12-24 12:55:36 UTC] Publishing story ...
+[2026-12-24 12:55:40 UTC] Published! Media ID: 18662158855001126
+[2026-12-24 12:55:40 UTC] Success! Posted Strawberry Mango 4.PNG as story (media_id=18662158855001126)
