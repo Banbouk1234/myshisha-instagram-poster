@@ -4064,3 +4064,17 @@
 [2026-12-26 19:51:37 UTC] Publishing story ...
 [2026-12-26 19:51:41 UTC] Published! Media ID: 18032438546939054
 [2026-12-26 19:51:41 UTC] Success! Posted Watermelon Ice 3.PNG as story (media_id=18032438546939054)
+[2026-12-27 12:18:28 UTC] === Instagram Story Poster started ===
+[2026-12-27 12:18:28 UTC] IG_USER_ID: 17841448557709921
+[2026-12-27 12:18:28 UTC] GITHUB_REPO: Banbouk1234/myshisha-instagram-poster
+[2026-12-27 12:18:28 UTC] Already posted: 57 images
+[2026-12-27 12:18:28 UTC] All images posted. Resetting cycle.
+[2026-12-27 12:18:28 UTC] Next image: 1.png
+[2026-12-27 12:18:28 UTC] Creating Instagram Stories container ...
+[2026-12-27 12:18:28 UTC]   image_url: https://raw.githubusercontent.com/Banbouk1234/myshisha-instagram-poster/main/1.png
+[2026-12-27 12:18:32 UTC] Container created: 18115898147618591
+[2026-12-27 12:18:32 UTC] Waiting for container to be FINISHED ...
+[2026-12-27 12:18:33 UTC]   status: FINISHED
+[2026-12-27 12:18:33 UTC] Publishing story ...
+[2026-12-27 12:18:38 UTC] Published! Media ID: 18001633644051637
+[2026-12-27 12:18:38 UTC] Success! Posted 1.png as story (media_id=18001633644051637)
